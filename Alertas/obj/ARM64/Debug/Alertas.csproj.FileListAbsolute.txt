@@ -1,0 +1,10 @@
+C:\Users\calebi.scosta\source\repos\Alertas\obj\ARM64\Debug\Alertas.csproj.AssemblyReference.cache
+C:\Users\calebi.scosta\source\repos\Alertas\obj\ARM64\Debug\Alertas.Form1.resources
+C:\Users\calebi.scosta\source\repos\Alertas\obj\ARM64\Debug\Alertas.Properties.Resources.resources
+C:\Users\calebi.scosta\source\repos\Alertas\obj\ARM64\Debug\Alertas.csproj.GenerateResource.cache
+C:\Users\calebi.scosta\source\repos\Alertas\obj\ARM64\Debug\Alertas.csproj.CoreCompileInputs.cache
+C:\Users\calebi.scosta\source\repos\Alertas\bin\ARM64\Debug\Alertas.exe.config
+C:\Users\calebi.scosta\source\repos\Alertas\bin\ARM64\Debug\Alertas.exe
+C:\Users\calebi.scosta\source\repos\Alertas\bin\ARM64\Debug\Alertas.pdb
+C:\Users\calebi.scosta\source\repos\Alertas\obj\ARM64\Debug\Alertas.exe
+C:\Users\calebi.scosta\source\repos\Alertas\obj\ARM64\Debug\Alertas.pdb
