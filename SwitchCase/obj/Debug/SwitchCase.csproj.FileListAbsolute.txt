@@ -1,0 +1,10 @@
+C:\Users\calebi.scosta\source\repos\SwitchCase\bin\Debug\SwitchCase.exe.config
+C:\Users\calebi.scosta\source\repos\SwitchCase\bin\Debug\SwitchCase.exe
+C:\Users\calebi.scosta\source\repos\SwitchCase\bin\Debug\SwitchCase.pdb
+C:\Users\calebi.scosta\source\repos\SwitchCase\obj\Debug\SwitchCase.csproj.AssemblyReference.cache
+C:\Users\calebi.scosta\source\repos\SwitchCase\obj\Debug\SwitchCase.frmSwitch.resources
+C:\Users\calebi.scosta\source\repos\SwitchCase\obj\Debug\SwitchCase.Properties.Resources.resources
+C:\Users\calebi.scosta\source\repos\SwitchCase\obj\Debug\SwitchCase.csproj.GenerateResource.cache
+C:\Users\calebi.scosta\source\repos\SwitchCase\obj\Debug\SwitchCase.csproj.CoreCompileInputs.cache
+C:\Users\calebi.scosta\source\repos\SwitchCase\obj\Debug\SwitchCase.exe
+C:\Users\calebi.scosta\source\repos\SwitchCase\obj\Debug\SwitchCase.pdb

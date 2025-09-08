@@ -1,0 +1,17 @@
+C:\Users\calebi.scosta\source\repos\calculadora simples\bin\Debug\net8.0-windows\calculadora simples.exe
+C:\Users\calebi.scosta\source\repos\calculadora simples\bin\Debug\net8.0-windows\calculadora simples.deps.json
+C:\Users\calebi.scosta\source\repos\calculadora simples\bin\Debug\net8.0-windows\calculadora simples.runtimeconfig.json
+C:\Users\calebi.scosta\source\repos\calculadora simples\bin\Debug\net8.0-windows\calculadora simples.dll
+C:\Users\calebi.scosta\source\repos\calculadora simples\bin\Debug\net8.0-windows\calculadora simples.pdb
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\calculadora_simples.Form1.resources
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\calculadora simples.csproj.GenerateResource.cache
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\calculadora simples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\calculadora simples.AssemblyInfoInputs.cache
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\calculadora simples.AssemblyInfo.cs
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\calculadora simples.csproj.CoreCompileInputs.cache
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\calculadora simples.sourcelink.json
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\calculadora simples.dll
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\refint\calculadora simples.dll
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\calculadora simples.pdb
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\calculadora simples.genruntimeconfig.cache
+C:\Users\calebi.scosta\source\repos\calculadora simples\obj\Debug\net8.0-windows\ref\calculadora simples.dll

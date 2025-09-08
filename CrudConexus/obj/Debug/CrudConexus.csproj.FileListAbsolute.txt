@@ -1,0 +1,11 @@
+C:\Users\calebi.scosta\source\repos\CrudConexus\bin\Debug\CrudConexus.exe.config
+C:\Users\calebi.scosta\source\repos\CrudConexus\bin\Debug\CrudConexus.exe
+C:\Users\calebi.scosta\source\repos\CrudConexus\bin\Debug\CrudConexus.pdb
+C:\Users\calebi.scosta\source\repos\CrudConexus\obj\Debug\CrudConexus.csproj.AssemblyReference.cache
+C:\Users\calebi.scosta\source\repos\CrudConexus\obj\Debug\CrudConexus.Form1.resources
+C:\Users\calebi.scosta\source\repos\CrudConexus\obj\Debug\CrudConexus.Properties.Resources.resources
+C:\Users\calebi.scosta\source\repos\CrudConexus\obj\Debug\CrudConexus.csproj.GenerateResource.cache
+C:\Users\calebi.scosta\source\repos\CrudConexus\obj\Debug\CrudConexus.csproj.CoreCompileInputs.cache
+C:\Users\calebi.scosta\source\repos\CrudConexus\obj\Debug\CrudConexus.exe
+C:\Users\calebi.scosta\source\repos\CrudConexus\obj\Debug\CrudConexus.pdb
+C:\Users\calebi.scosta\source\repos\CrudConexus\obj\Debug\Crud.frmCadastrodeClientes.resources
